@@ -26,7 +26,7 @@
 - SpecterSQLi
 
 ## 📊 GitHub Activity
-![](https://github-profile-tracker.rhshourav.workers.dev/?v=1796087388)
+![](https://github-profile-tracker.rhshourav.workers.dev/?v=1796174371)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rhshourav&theme=transparent)
 
 ## 🏆 TryHackMe
@@ -36,7 +36,7 @@
 - Discord: 816692017496064002
 - Telegram: @rhshourav
 
-⏱️ Last updated: December 01, 2026 07:09:48 AM
+⏱️ Last updated: December 02, 2026 07:19:31 AM
 
 
  [![Auto Regenerate README](https://github.com/shouravx/shouravx/actions/workflows/regenerate.yml/badge.svg)](https://github.com/shouravx/shouravx/actions/workflows/regenerate.yml) ![](https://komarev.com/ghpvc/?username=shouravx&color=03fca9)
